@@ -1,0 +1,26 @@
+name = "BB25Halt07"
+version = "1.0.0"
+description = "Lean proof that the BB(2,5) holdout #07 halts from the blank tape"
+keywords = ["math"]
+license = "Apache-2.0"
+licenseFiles = ["LICENSE"]
+readmeFile = "README.md"
+defaultTargets = ["BB25Holdout07"]
+
+# The options of the cryptids package, so that the files are checked as they would be there.
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+weak.linter.style.header = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "Cryptids"
+git = "https://github.com/google-deepmind/cryptids"
+rev = "b4d84c3c5a9561a5b5eaac611262014a367e8446"
+
+[[lean_lib]]
+name = "BB25Holdout07"
+leanOptions = { autoImplicit = false }
+globs = ["BB25Holdout07", "BB25Holdout07.DelayFromBlank"]

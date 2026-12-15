@@ -1,0 +1,6 @@
+/.lake/
+/generator/target/
+# generated modules: release asset bb25-07-generated-shards.tar.zst, or regenerate (see README.md)
+/BB25Holdout07/Tier*.lean
+/BB25Holdout07/SevenFullHaltCert.lean
+*.tar.zst

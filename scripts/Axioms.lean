@@ -1,0 +1,5 @@
+import BB25Holdout07
+import BB25Holdout07.DelayFromBlank
+
+#print axioms BusyBeaver.M_1RBHHH3RA2LA2RB_2LB3LA4LB4RA0RA.is_halt
+#print axioms BusyBeaver.M_1RBHHH3RA2LA2RB_2LB3LA4LB4RA0RA.Splice.delay_from_blank
